@@ -1,0 +1,97 @@
+[
+  {
+    "ContainingType": "CourseAPI.Controllers.Admin.GroupController",
+    "Method": "Create",
+    "RelativePath": "api/admin/Group/Create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CourseAPI.Helpers.DTOs.Group.GroupCreateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CourseAPI.Controllers.Admin.GroupController",
+    "Method": "Delete",
+    "RelativePath": "api/admin/Group/Delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CourseAPI.Controllers.Admin.GroupController",
+    "Method": "Edit",
+    "RelativePath": "api/admin/Group/Edit/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "CourseAPI.Helpers.DTOs.Group.GroupEditDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CourseAPI.Controllers.Client.GroupController",
+    "Method": "GetAll",
+    "RelativePath": "api/client/Group/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CourseAPI.Controllers.Client.GroupController",
+    "Method": "GetById",
+    "RelativePath": "api/client/Group/GetById/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CourseAPI.Controllers.Client.GroupController",
+    "Method": "SearchByName",
+    "RelativePath": "api/client/Group/SearchByName",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "searchText",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

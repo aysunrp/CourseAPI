@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Controllers",
+    "\\Data",
+    "\\Helpers",
+    "\\Models",
+    "\\obj"
+  ],
+  "SelectedNode": "\\obj\\CourseAPI.csproj.nuget.g.targets",
+  "PreviewInSolutionExplorer": false
+}

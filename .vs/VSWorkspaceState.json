@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\CourseAPI",
+    "\\CourseAPI\\Controllers",
+    "\\CourseAPI\\Controllers\\Admin",
+    "\\CourseAPI\\Controllers\\Client",
+    "\\CourseAPI\\Data",
+    "\\CourseAPI\\Helpers",
+    "\\CourseAPI\\Helpers\\DTOs",
+    "\\CourseAPI\\Helpers\\DTOs\\Group",
+    "\\CourseAPI\\Helpers\\DTOs\\Room"
+  ],
+  "PreviewInSolutionExplorer": false
+}
