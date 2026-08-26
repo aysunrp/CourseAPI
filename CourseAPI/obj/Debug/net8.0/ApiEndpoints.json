@@ -53,6 +53,59 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "CourseAPI.Controllers.Admin.RoomController",
+    "Method": "Create",
+    "RelativePath": "api/admin/Room/Create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CourseAPI.Helpers.DTOs.Room.RoomCreateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CourseAPI.Controllers.Admin.RoomController",
+    "Method": "Delete",
+    "RelativePath": "api/admin/Room/Delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CourseAPI.Controllers.Admin.RoomController",
+    "Method": "Edit",
+    "RelativePath": "api/admin/Room/Edit/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "CourseAPI.Helpers.DTOs.Room.RoomEditDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "CourseAPI.Controllers.Client.GroupController",
     "Method": "GetAll",
     "RelativePath": "api/client/Group/GetAll",
@@ -82,6 +135,48 @@
     "ContainingType": "CourseAPI.Controllers.Client.GroupController",
     "Method": "SearchByName",
     "RelativePath": "api/client/Group/SearchByName",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "searchText",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CourseAPI.Controllers.Client.RoomController",
+    "Method": "GetAll",
+    "RelativePath": "api/client/Room/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CourseAPI.Controllers.Client.RoomController",
+    "Method": "GetById",
+    "RelativePath": "api/client/Room/GetById/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CourseAPI.Controllers.Client.RoomController",
+    "Method": "SearchByName",
+    "RelativePath": "api/client/Room/SearchByName",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,

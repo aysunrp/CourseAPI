@@ -3,20 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\CourseAPI\\CourseAPI\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{83F5F555-5CD8-3F31-E7EE-33395BC44F7A}|CourseAPI\\CourseAPI.csproj|c:\\users\\hp\\desktop\\courseapi\\courseapi\\courseapi\\controllers\\client\\groupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{83F5F555-5CD8-3F31-E7EE-33395BC44F7A}|CourseAPI\\CourseAPI.csproj|solutionrelative:courseapi\\controllers\\client\\groupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{83F5F555-5CD8-3F31-E7EE-33395BC44F7A}|CourseAPI\\CourseAPI.csproj|c:\\users\\hp\\desktop\\courseapi\\courseapi\\courseapi\\controllers\\admin\\groupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{83F5F555-5CD8-3F31-E7EE-33395BC44F7A}|CourseAPI\\CourseAPI.csproj|solutionrelative:courseapi\\controllers\\admin\\groupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{83F5F555-5CD8-3F31-E7EE-33395BC44F7A}|CourseAPI\\CourseAPI.csproj|c:\\users\\hp\\desktop\\courseapi\\courseapi\\courseapi\\controllers\\client\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{83F5F555-5CD8-3F31-E7EE-33395BC44F7A}|CourseAPI\\CourseAPI.csproj|solutionrelative:courseapi\\controllers\\client\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{83F5F555-5CD8-3F31-E7EE-33395BC44F7A}|CourseAPI\\CourseAPI.csproj|c:\\users\\hp\\desktop\\courseapi\\courseapi\\courseapi\\controllers\\admin\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{83F5F555-5CD8-3F31-E7EE-33395BC44F7A}|CourseAPI\\CourseAPI.csproj|solutionrelative:courseapi\\controllers\\admin\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83F5F555-5CD8-3F31-E7EE-33395BC44F7A}|CourseAPI\\CourseAPI.csproj|c:\\users\\hp\\desktop\\courseapi\\courseapi\\courseapi\\controllers\\client\\groupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83F5F555-5CD8-3F31-E7EE-33395BC44F7A}|CourseAPI\\CourseAPI.csproj|solutionrelative:courseapi\\controllers\\client\\groupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83F5F555-5CD8-3F31-E7EE-33395BC44F7A}|CourseAPI\\CourseAPI.csproj|c:\\users\\hp\\desktop\\courseapi\\courseapi\\courseapi\\controllers\\admin\\groupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83F5F555-5CD8-3F31-E7EE-33395BC44F7A}|CourseAPI\\CourseAPI.csproj|solutionrelative:courseapi\\controllers\\admin\\groupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,50 +26,50 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "RoomController.cs",
               "DocumentMoniker": "C:\\Users\\HP\\Desktop\\CourseAPI\\CourseAPI\\CourseAPI\\Controllers\\Client\\RoomController.cs",
               "RelativeDocumentMoniker": "CourseAPI\\Controllers\\Client\\RoomController.cs",
               "ToolTip": "C:\\Users\\HP\\Desktop\\CourseAPI\\CourseAPI\\CourseAPI\\Controllers\\Client\\RoomController.cs",
               "RelativeToolTip": "CourseAPI\\Controllers\\Client\\RoomController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-26T19:47:51.116Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "GroupController.cs",
               "DocumentMoniker": "C:\\Users\\HP\\Desktop\\CourseAPI\\CourseAPI\\CourseAPI\\Controllers\\Client\\GroupController.cs",
               "RelativeDocumentMoniker": "CourseAPI\\Controllers\\Client\\GroupController.cs",
               "ToolTip": "C:\\Users\\HP\\Desktop\\CourseAPI\\CourseAPI\\CourseAPI\\Controllers\\Client\\GroupController.cs",
               "RelativeToolTip": "CourseAPI\\Controllers\\Client\\GroupController.cs",
-              "ViewState": "AgIAACYAAAAAAAAAAAAgwD4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwD4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-26T19:46:43.797Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "RoomController.cs",
               "DocumentMoniker": "C:\\Users\\HP\\Desktop\\CourseAPI\\CourseAPI\\CourseAPI\\Controllers\\Admin\\RoomController.cs",
               "RelativeDocumentMoniker": "CourseAPI\\Controllers\\Admin\\RoomController.cs",
               "ToolTip": "C:\\Users\\HP\\Desktop\\CourseAPI\\CourseAPI\\CourseAPI\\Controllers\\Admin\\RoomController.cs",
               "RelativeToolTip": "CourseAPI\\Controllers\\Admin\\RoomController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAACAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAiwE4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-26T19:46:07.402Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "GroupController.cs",
               "DocumentMoniker": "C:\\Users\\HP\\Desktop\\CourseAPI\\CourseAPI\\CourseAPI\\Controllers\\Admin\\GroupController.cs",
               "RelativeDocumentMoniker": "CourseAPI\\Controllers\\Admin\\GroupController.cs",
@@ -77,8 +77,7 @@
               "RelativeToolTip": "CourseAPI\\Controllers\\Admin\\GroupController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-26T19:37:37.583Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-26T19:37:37.583Z"
             }
           ]
         }
